@@ -23,9 +23,8 @@ header {
     align-items: center;
     justify-content: center;
     background:
-        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.22), transparent 24%),
-        radial-gradient(circle at 85% 70%, rgba(255, 220, 236, 0.18), transparent 22%),
-        linear-gradient(135deg, #8e3158, #d35b91);
+        linear-gradient(rgba(100, 28, 65, 0.42), rgba(165, 54, 105, 0.58)),
+        url('/foto/portada.jpeg') center center / cover no-repeat;
     color: white;
     text-align: center;
     padding: 105px 20px;
@@ -451,6 +450,7 @@ footer h3 {
     header h1 {
         font-size: 38px;
     }
+
 }
 
 /* CELULARES */
@@ -465,6 +465,7 @@ footer h3 {
     header h1 {
         font-size: 29px;
     }
+
 
     header h2 {
         font-size: 21px;
