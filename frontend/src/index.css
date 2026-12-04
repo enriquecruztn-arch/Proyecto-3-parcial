@@ -290,6 +290,11 @@ tr:hover {
 
 /* FORMULARIO DE CITAS */
 
+.subtitulo-cita {
+    margin-bottom: 20px;
+    color: #765568;
+}
+
 #formularioCita {
     max-width: 680px;
     margin: 30px auto;
