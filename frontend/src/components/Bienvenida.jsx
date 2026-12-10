@@ -1,6 +1,6 @@
 function Bienvenida() {
   return (
-    <section id="inicio" className="bienvenida">
+    <header id="inicio" className="bienvenida">
       <h1>Sala de Belleza Miriam Osorio</h1>
       <h2>Tu belleza es nuestra inspiración</h2>
       <p>
@@ -9,7 +9,7 @@ function Bienvenida() {
         para que te sientas increíble.
       </p>
       <a href="#citas" className="boton">Solicitar una cita</a>
-    </section>
+    </header>
   );
 }
 

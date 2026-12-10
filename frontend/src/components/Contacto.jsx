@@ -1,18 +1,19 @@
-function Precios() {
+function Contacto() {
   return (
-    <section id="precios" className="seccion">
-      <h2>Lista de precios</h2>
-      <p>Consulta los precios de nuestros servicios directamente con nosotros.</p>
+    <section id="contacto" className="seccion">
+      <h2>Contáctanos</h2>
+      <p>Estamos listas para atenderte.</p>
+      <p>Teléfono: 55 2933 3430</p>
       <a
         className="boton"
         href="https://wa.me/525529333430"
         target="_blank"
         rel="noreferrer"
       >
-        Consultar precios
+        Enviar WhatsApp
       </a>
     </section>
   );
 }
 
-export default Precios;
+export default Contacto;
