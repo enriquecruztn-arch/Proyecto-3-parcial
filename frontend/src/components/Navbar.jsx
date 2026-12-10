@@ -9,6 +9,7 @@ function Navbar() {
       <a href="#horarios">Horarios</a>
       <a href="#precios">Precios</a>
       <a href="#citas">Citas</a>
+      <a href="#opiniones">Opiniones</a>
       <a href="#contacto">Contacto</a>
     </nav>
   );

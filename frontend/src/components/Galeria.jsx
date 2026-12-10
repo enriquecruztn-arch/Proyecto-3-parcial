@@ -6,7 +6,15 @@ function Galeria() {
     "cejas.jpeg",
     "pestañas.jpeg",
     "uñas.jpeg",
-    "podologia.jpeg"
+    "podologia.jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.28.jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.28 (1).jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.29.jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.29 (1).jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.29 (2).jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.29 (3).jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.29 (4).jpeg",
+    "WhatsApp Image 2026-12-09 at 11.13.29 (5).jpeg"
   ];
   const [indice, setIndice] = useState(0);
   const imagenActual = imagenes[indice];
